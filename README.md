@@ -2,6 +2,8 @@
 
 A focused Flagsmith Experimentation project testing whether a guided API builder or a ready-to-run quickstart helps developers make their first successful API request faster.
 
+Public GitHub Pages deployment: https://deepshekhar555.github.io/first-call-lab/
+
 ## Run locally
 
 ```sh

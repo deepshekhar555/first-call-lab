@@ -1,0 +1,8 @@
+{
+  "message": "Your first API call worked.",
+  "status": "ok",
+  "data": {
+    "greeting": "Hello, developer!",
+    "next_step": "You are ready to build something."
+  }
+}

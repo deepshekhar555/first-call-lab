@@ -109,7 +109,7 @@ function App() {
     setRequestState('loading')
     setResponse('')
     try {
-      const result = await fetch('/api/v1/hello')
+      const result = await fetch(`${import.meta.env.BASE_URL}api/v1/hello.json`)
       if (!result.ok) {
         throw new Error(`The demo API returned HTTP ${result.status}.`)
       }
@@ -326,7 +326,7 @@ function Quickstart() {
         <span className="url-copy">COPY</span>
       </div>
       <div className="code-heading"><span>QUICKSTART</span><span>JAVASCRIPT</span></div>
-      <pre className="code-block"><span className="code-muted">01</span> <span className="code-purple">const</span> response = <span className="code-purple">await</span> <span className="code-yellow">fetch</span>(<span className="code-green">'/api/v1/hello'</span>);{'\n'}<span className="code-muted">02</span> <span className="code-purple">const</span> data = <span className="code-purple">await</span> response.<span className="code-yellow">json</span>();{'\n'}<span className="code-muted">03</span> console.<span className="code-yellow">log</span>(data);</pre>
+      <pre className="code-block"><span className="code-muted">01</span> <span className="code-purple">const</span> response = <span className="code-purple">await</span> <span className="code-yellow">fetch</span>(<span className="code-green">'./api/v1/hello.json'</span>);{'\n'}<span className="code-muted">02</span> <span className="code-purple">const</span> data = <span className="code-purple">await</span> response.<span className="code-yellow">json</span>();{'\n'}<span className="code-muted">03</span> console.<span className="code-yellow">log</span>(data);</pre>
     </div>
   )
 }
