@@ -1,0 +1,11 @@
+Hi judges. I'm Deep Shekhar Halder, and this is First Call Lab.
+
+Developers often struggle with the first API request. Our project asks a simple question: does a guided builder help more than a ready-to-run quickstart?
+
+We built two experiences behind one Flagsmith multivariate flag. In variant A, users see a runnable JavaScript quickstart. In variant B, they see a guided one-step request builder. Traffic is split fifty-fifty.
+
+The primary metric is first_request_succeeded. It fires once only after the request returns two hundred OK. First Call Lab uses a persistent visitor identity, so each assignment is stable and repeated success is not counted twice.
+
+The app is live on GitHub Pages. Flagsmith serves the live assignment, and the success event is sent back to the experiment. We tested both variants in the browser, and both returned a successful response.
+
+The project is public on GitHub with setup steps in the README, and the live deployment keeps the demo available to judges. Thank you for reviewing First Call Lab.
