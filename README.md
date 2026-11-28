@@ -4,6 +4,8 @@ A focused Flagsmith Experimentation project testing whether a guided API builder
 
 Public GitHub Pages deployment: https://deepshekhar555.github.io/first-call-lab/
 
+Three-minute narrated demo (MP4): https://github.com/deepshekhar555/first-call-lab/releases/download/demo-v1/demo-video-3min.mp4
+
 ## Run locally
 
 ```sh

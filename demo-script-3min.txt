@@ -1,37 +1,31 @@
-Hello judges, and welcome to First Call Lab. I am Deep Shekhar Halder.
+Hello judges. I’m Deep Shekhar Halder, and this is First Call Lab.
 
-The problem this project explores is simple but important: a developer's first API request is often the moment they decide whether a new tool is understandable or frustrating. Existing onboarding can show a blank editor, a long technical tutorial, or a code snippet that is difficult to adapt.
+A developer’s first API request can be harder than it should be. A blank editor, unfamiliar endpoint, or long setup guide can get in the way. We built a focused experiment to ask: which onboarding experience helps developers succeed sooner?
 
-First Call Lab compares two real onboarding experiences behind a Flagsmith multivariate feature flag.
+First Call Lab compares two experiences behind one Flagsmith multivariate feature flag.
 
-Variant A is a Quickstart. It shows a runnable JavaScript example and a Run this request button. It tells the developer exactly what to execute first.
+Variant A, Quickstart, shows a runnable JavaScript example and a Run this request button.
 
-Variant B is a Guided Builder. It presents the HTTP method, endpoint, and a single Send my first request action. It asks the developer to make fewer decisions before they get their first successful response.
+Variant B, Guided Builder, shows the HTTP method and endpoint, then offers one Send my first request action.
 
-Both variants use the same endpoint and the same visual system. This is important because it keeps the experiment focused on one question: which presentation helps users reach a successful first API request faster?
+Both experiences use the same deterministic demo API. That keeps the experiment focused on onboarding, not different backend behavior.
 
-Our hypothesis is that the guided builder will improve first-request completion compared with the runnable quickstart.
+Our hypothesis is that developers assigned to the guided builder will complete their first successful request faster than developers assigned to the quickstart.
 
-In Flagsmith, we created a multivariate flag named first-call-lab-experience. It has two string variations: quickstart and guided. The experiment distributes visitors evenly between those two variants.
+The Flagsmith feature is named first-call-lab-experience. Quickstart is the control; guided is the variation. Traffic is split evenly, fifty-fifty.
 
-First Call Lab gives a browser a stable identity. The frontend asks Flagsmith for the assigned value, displays the matching experience, and does not switch variants arbitrarily on each reload. This makes the demo behavior consistent and suitable for real traffic.
+When the app opens, it creates a stable browser identity and asks Flagsmith for that visitor’s experiment assignment. The frontend displays the assigned experience and preserves that assignment for the visitor.
 
-On the page, users can clearly see their assigned experience, the fifty-fifty experiment split, the primary metric, and Flagsmith connection status. The success metric is named first_request_succeeded.
+Our primary metric is first_request_succeeded. It fires only after the API returns HTTP 200. A button click alone does not count. If the request fails, the app shows an error and does not send a success event. A successful conversion is recorded once per browser identity and environment.
 
-The metric fires only after the demo API returns HTTP 200. The app deliberately waits for the successful response, and it records the event once per browser identity. It does not count simple button clicks as conversions. If the request fails, it reports the failure instead of recording success.
+The frontend uses React, TypeScript, Vite, and the Flagsmith JavaScript SDK. The SDK provides the flag assignment, experiment exposure, and event delivery. The client-side environment key stays out of the public source code.
 
-The frontend is a React and TypeScript application built with Vite. It uses the maintained Flagsmith JavaScript SDK. It loads the client-side environment key, initializes a stable identity, and enables the SDK event pipeline.
+Here is the live project. Flagsmith is connected and has assigned this visitor to the guided builder. When we send the request, the demo API returns HTTP 200 and First Call Lab displays the response. The app then sends first_request_succeeded to Flagsmith.
 
-The success event is sent through Flagsmith with the conversion only after the HTTP response succeeds. Flagsmith then associates that event with the visitor's multivariate flag assignment and running experiment.
+First Call Lab is deployed publicly on GitHub Pages. Its public GitHub repository includes setup instructions, flag configuration, metric details, and guidance for safely using a client-side key.
 
-The app is public on GitHub Pages, and the source is public on GitHub. The README explains setup, environment configuration, the experiment hypothesis, event behavior, and the requirement to use a client-side environment key rather than a server key.
+The experiment is running in the Development environment. Judges can inspect live assignment and event results in Flagsmith. We do not present local demo counts as real experiment data, or claim a statistical winner before there is enough traffic.
 
-In this demo, the public app is connected to Flagsmith. The public visitor received a live assignment, and the browser successfully requested the demo API and displayed HTTP 200 with the response message. That verifies the frontend, SDK assignment, API response, and conversion flow together.
+This project is deliberately focused: one developer problem, two comparable versions, one flag, one clear metric, and a working end-to-end demo. It shows how Flagsmith can help teams test an onboarding decision and roll out a winner with the same flag.
 
-In Flagsmith, judges can inspect the running experiment and its exposure and conversion data. The event pipeline and managed warehouse make the trial measurable. Local demo counts remain clearly labeled and are never presented as real experiment results.
-
-Why might this win Track 1? It is small enough to understand immediately, but it is complete. There is a real hypothesis, real variants behind a feature flag, a stable visitor split, an early and meaningful metric, live event tracking, and a deterministic way to demonstrate the flow.
-
-The project is not trying to judge the size of an application. It judges whether the experiment and the evidence are clear. A developer can change both variants by changing the Flagsmith flag, see assignments in the UI, send success events, and explain the result.
-
-Thank you for reviewing First Call Lab: one flag, two onboarding experiences, and one clear success metric. The public repository, live deployment, setup instructions, and demo are all linked for review.
+Thank you for watching First Call Lab.

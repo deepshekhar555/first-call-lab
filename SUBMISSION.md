@@ -12,6 +12,12 @@ https://github.com/deepshekhar555/first-call-lab
 ## Live deployment
 https://deepshekhar555.github.io/first-call-lab/
 
+## Demo video
+The final three-minute, narrated MP4 is available in the public GitHub release:
+https://github.com/deepshekhar555/first-call-lab/releases/download/demo-v1/demo-video-3min.mp4
+
+The hackathon form specifically requests a YouTube or Loom URL. Upload `demo-video-3min.mp4` to YouTube as **Unlisted** (or Loom) and paste that platform's share URL into the form. The GitHub release URL is a direct download and may not satisfy the form's video-host requirement.
+
 ## What was built
 First Call Lab is a focused developer-onboarding experiment. It compares two experiences that help a new developer make their first successful API request:
 
@@ -45,7 +51,7 @@ The first API request is a common activation barrier for developers. The app is 
 
 **Source event:** The app sends the event through the Flagsmith JavaScript SDK's event pipeline once for a converted browser.
 
-**Result status:** The live app assigned both variants during browser testing. The public deployment displayed Flagsmith connected, received live assignment, and returned HTTP 200 for the guided request.
+**Result status:** The live app displayed Flagsmith connected and received live assignments. Browser testing returned HTTP 200 for requests. A statistical winner has not been established; report the actual Flagsmith experiment results after sufficient traffic, rather than claiming a winner from a demo request.
 
 The app's demo environment does not claim simulated local counts as real experiment results. Judges should use the live Flagsmith experiment page for upstream warehouse and Bayesian result verification.
 
