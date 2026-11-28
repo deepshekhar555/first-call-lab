@@ -6,6 +6,16 @@ Public GitHub Pages deployment: https://deepshekhar555.github.io/first-call-lab/
 
 Three-minute narrated demo (MP4): https://github.com/deepshekhar555/first-call-lab/releases/download/demo-v1/demo-video-3min.mp4
 
+## Project assets
+
+- Hackathon-ready narrated video under three minutes: [`demo-video-2m56s.mp4`](./docs/demo/video/demo-video-2m56s.mp4)
+- Full three-minute narrated video: [`demo-video-3min.mp4`](./docs/demo/video/demo-video-3min.mp4)
+- Voiceover script: [`demo-script-3min.txt`](./docs/demo/video/demo-script-3min.txt)
+- YouTube thumbnail: [`youtube-thumbnail.png`](./docs/demo/thumbnail/youtube-thumbnail.png)
+- App screenshots: [`docs/screenshots/app`](./docs/screenshots/app)
+- Demo slide screenshots: [`docs/screenshots/demo-slides`](./docs/screenshots/demo-slides)
+- Editable slide source: [`slides.html`](./docs/demo/source/slides.html)
+
 ## Run locally
 
 ```sh

@@ -16,7 +16,7 @@ https://deepshekhar555.github.io/first-call-lab/
 The final three-minute, narrated MP4 is available in the public GitHub release:
 https://github.com/deepshekhar555/first-call-lab/releases/download/demo-v1/demo-video-3min.mp4
 
-The hackathon form specifically requests a YouTube or Loom URL. Upload `demo-video-3min.mp4` to YouTube as **Unlisted** (or Loom) and paste that platform's share URL into the form. The GitHub release URL is a direct download and may not satisfy the form's video-host requirement.
+The hackathon asks for a video under three minutes. Use the 2:56 narrated version at [`docs/demo/video/demo-video-2m56s.mp4`](./docs/demo/video/demo-video-2m56s.mp4). Upload it to YouTube as **Unlisted** (or Loom) and paste that platform's share URL into the form. The GitHub release URL is a direct download and may not satisfy the form's video-host requirement.
 
 ## What was built
 First Call Lab is a focused developer-onboarding experiment. It compares two experiences that help a new developer make their first successful API request:
