@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#f7f7f4"/>
+<text x="80" y="125" fill="#679b3d" font-family="Arial" font-size="28" font-weight="700">FRONTEND FLOW</text>
+<text x="80" y="220" fill="#242323" font-family="Arial" font-size="48" font-weight="700">React + TypeScript + Flagsmith SDK</text>
+<g fill="#ffffff" stroke="#e7e7e1" stroke-width="3">
+<rect x="80" y="320" width="250" height="170" rx="16"/>
+<rect x="375" y="320" width="250" height="170" rx="16"/>
+<rect x="670" y="320" width="250" height="170" rx="16"/>
+<rect x="965" y="320" width="235" height="170" rx="16"/>
+</g>
+<text x="205" y="385" text-anchor="middle" fill="#242323" font-family="Arial" font-size="24" font-weight="700">IDENTITY</text>
+<text x="500" y="385" text-anchor="middle" fill="#242323" font-family="Arial" font-size="24" font-weight="700">ASSIGNMENT</text>
+<text x="795" y="385" text-anchor="middle" fill="#242323" font-family="Arial" font-size="24" font-weight="700">REQUEST</text>
+<text x="1082" y="385" text-anchor="middle" fill="#242323" font-family="Arial" font-size="24" font-weight="700">CONVERSION</text>
+<text x="205" y="430" text-anchor="middle" fill="#777772" font-family="Arial" font-size="20">Stable browser ID</text>
+<text x="500" y="430" text-anchor="middle" fill="#777772" font-family="Arial" font-size="20">Quickstart or guided</text>
+<text x="795" y="430" text-anchor="middle" fill="#777772" font-family="Arial" font-size="20">One demo API call</text>
+<text x="1082" y="430" text-anchor="middle" fill="#777772" font-family="Arial" font-size="20">first_request_succeeded</text>
+</svg>

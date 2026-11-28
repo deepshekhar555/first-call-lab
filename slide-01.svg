@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#f7f7f4"/>
+<rect x="70" y="70" width="1140" height="580" rx="24" fill="#ffffff" stroke="#e7e7e1"/>
+<text x="120" y="175" fill="#242323" font-family="Arial" font-size="34" font-weight="700">FIRST CALL LAB</text>
+<text x="120" y="285" fill="#242323" font-family="Arial" font-size="58" font-weight="700">A better first API call</text>
+<text x="120" y="350" fill="#777772" font-family="Arial" font-size="30">Can a guided experience beat a runnable quickstart?</text>
+<rect x="120" y="430" width="1040" height="3" fill="#e7e7e1"/>
+<text x="120" y="500" fill="#679b3d" font-family="Arial" font-size="24">TRACK 01  •  TEST SOMETHING REAL</text>
+<text x="120" y="550" fill="#777772" font-family="Arial" font-size="22">A Flagsmith Experimentation project</text>
+</svg>

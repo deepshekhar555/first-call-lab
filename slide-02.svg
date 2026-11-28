@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#20221e"/>
+<text x="80" y="125" fill="#c4f18b" font-family="Arial" font-size="28" font-weight="700">THE EXPERIMENT</text>
+<text x="80" y="230" fill="#ffffff" font-family="Arial" font-size="52" font-weight="700">Two ways to make one first request</text>
+<rect x="80" y="300" width="530" height="270" rx="18" fill="#30332d"/>
+<text x="125" y="360" fill="#c4f18b" font-family="Arial" font-size="28" font-weight="700">A  QUICKSTART</text>
+<text x="125" y="420" fill="#ffffff" font-family="Arial" font-size="24">Runnable JavaScript example</text>
+<text x="125" y="465" fill="#b7b9b0" font-family="Arial" font-size="22">Run this request</text>
+<text x="125" y="510" fill="#b7b9b0" font-family="Arial" font-size="22">50 percent of traffic</text>
+<rect x="670" y="300" width="530" height="270" rx="18" fill="#30332d"/>
+<text x="715" y="360" fill="#e0bd7d" font-family="Arial" font-size="28" font-weight="700">B  GUIDED BUILDER</text>
+<text x="715" y="420" fill="#ffffff" font-family="Arial" font-size="24">Method, endpoint, and one action</text>
+<text x="715" y="465" fill="#b7b9b0" font-family="Arial" font-size="22">Send my first request</text>
+<text x="715" y="510" fill="#b7b9b0" font-family="Arial" font-size="22">50 percent of traffic</text>
+</svg>

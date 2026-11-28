@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#20221e"/>
+<text x="80" y="125" fill="#c4f18b" font-family="Arial" font-size="28" font-weight="700">SUCCESS METRIC</text>
+<text x="80" y="225" fill="#ffffff" font-family="Arial" font-size="50" font-weight="700">first_request_succeeded</text>
+<text x="80" y="300" fill="#b7b9b0" font-family="Arial" font-size="28">One conversion per browser identity</text>
+<rect x="80" y="380" width="1120" height="4" fill="#55584f"/>
+<circle cx="130" cy="470" r="34" fill="#c4f18b"/>
+<text x="130" y="481" text-anchor="middle" fill="#20221e" font-family="Arial" font-size="28" font-weight="700">1</text>
+<text x="190" y="478" fill="#ffffff" font-family="Arial" font-size="26">Visitor receives a stable assignment</text>
+<circle cx="130" cy="545" r="34" fill="#c4f18b"/>
+<text x="130" y="556" text-anchor="middle" fill="#20221e" font-family="Arial" font-size="28" font-weight="700">2</text>
+<text x="190" y="553" fill="#ffffff" font-family="Arial" font-size="26">Demo API returns HTTP 200</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#20221e"/>
+<text x="80" y="125" fill="#c4f18b" font-family="Arial" font-size="28" font-weight="700">LIVE DEMONSTRATION</text>
+<text x="80" y="220" fill="#ffffff" font-family="Arial" font-size="48" font-weight="700">Flagsmith connected</text>
+<rect x="80" y="300" width="1120" height="90" rx="14" fill="#30332d"/>
+<text x="120" y="357" fill="#c4f18b" font-family="Arial" font-size="24">ASSIGNMENT</text>
+<text x="430" y="357" fill="#ffffff" font-family="Arial" font-size="28">A / Quickstart or B / Guided Builder</text>
+<rect x="80" y="420" width="1120" height="90" rx="14" fill="#30332d"/>
+<text x="120" y="477" fill="#c4f18b" font-family="Arial" font-size="24">RESULT</text>
+<text x="430" y="477" fill="#ffffff" font-family="Arial" font-size="28">200 OK - success event recorded once</text>
+</svg>

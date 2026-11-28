@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#f7f7f4"/>
+<text x="80" y="125" fill="#679b3d" font-family="Arial" font-size="28" font-weight="700">FLAGSmith CONFIGURATION</text>
+<text x="80" y="215" fill="#242323" font-family="Arial" font-size="48" font-weight="700">One feature. Two stable variations.</text>
+<rect x="80" y="300" width="1120" height="90" rx="14" fill="#ffffff" stroke="#e7e7e1"/>
+<text x="120" y="357" fill="#777772" font-family="Arial" font-size="22">FEATURE FLAG</text>
+<text x="430" y="357" fill="#242323" font-family="Arial" font-size="26" font-weight="700">first-call-lab-experience</text>
+<rect x="80" y="420" width="540" height="130" rx="14" fill="#edf4e5"/>
+<text x="120" y="470" fill="#679b3d" font-family="Arial" font-size="24" font-weight="700">CONTROL</text>
+<text x="120" y="515" fill="#242323" font-family="Arial" font-size="30">quickstart</text>
+<rect x="660" y="420" width="540" height="130" rx="14" fill="#f7f3e9"/>
+<text x="700" y="470" fill="#a47d43" font-family="Arial" font-size="24" font-weight="700">VARIATION</text>
+<text x="700" y="515" fill="#242323" font-family="Arial" font-size="30">guided</text>
+</svg>

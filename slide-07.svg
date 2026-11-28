@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#f7f7f4"/>
+<text x="80" y="125" fill="#679b3d" font-family="Arial" font-size="28" font-weight="700">JUDGES CAN REVIEW</text>
+<text x="80" y="220" fill="#242323" font-family="Arial" font-size="48" font-weight="700">Complete public submission</text>
+<text x="80" y="310" fill="#242323" font-family="Arial" font-size="30">Public GitHub repository</text>
+<text x="80" y="365" fill="#777772" font-family="Arial" font-size="24">README setup and experiment explanation</text>
+<text x="80" y="430" fill="#242323" font-family="Arial" font-size="30">Live GitHub Pages deployment</text>
+<text x="80" y="485" fill="#777772" font-family="Arial" font-size="24">One flag, two experiences, one success metric</text>
+<text x="80" y="600" fill="#679b3d" font-family="Arial" font-size="32" font-weight="700">Thank you for reviewing First Call Lab</text>
+</svg>
